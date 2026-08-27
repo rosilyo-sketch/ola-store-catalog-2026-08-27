@@ -1,0 +1,6 @@
+rows: 3287
+in_stock: 3287
+out_of_stock: 0
+backorder: 0
+last_page: 33
+failed_pages: none
